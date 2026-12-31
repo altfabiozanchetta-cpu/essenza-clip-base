@@ -1,0 +1,18 @@
+bin/
+obj/
+build/
+.vs/
+*.user
+.env
+# FFmpeg: si scarica, non si salva qui (vedi README)
+ffmpeg/
+installer/stage/
+installer/uscita/
+# video e audio di prova
+*.mp4
+*.mov
+*.mkv
+*.mp3
+*.wav
+installer/prova-pc-pulito.wsb
+__pycache__/

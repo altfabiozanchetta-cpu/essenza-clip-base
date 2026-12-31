@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/EssenzaClip.Motore/EssenzaClip.Motore.csproj" />
+    <Project Path="src/EssenzaClip.Interfaccia/EssenzaClip.Interfaccia.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/EssenzaClip.Test/EssenzaClip.Test.csproj" />
+  </Folder>
+</Solution>

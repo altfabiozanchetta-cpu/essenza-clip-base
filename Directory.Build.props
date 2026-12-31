@@ -1,0 +1,14 @@
+<Project>
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <!-- Nei file compilati niente percorsi del PC di chi compila. -->
+    <PathMap>$(MSBuildThisFileDirectory)=/_/</PathMap>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <Company>Fabio Zanchetta</Company>
+    <Product>Essenza Clip</Product>
+    <Version>1.0.0</Version>
+  </PropertyGroup>
+</Project>

@@ -1,0 +1,23 @@
+<Application xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="EssenzaClip.Interfaccia.App"
+             RequestedThemeVariant="Dark">
+  <Application.Resources>
+    <ResourceDictionary>
+      <ResourceDictionary.MergedDictionaries>
+        <ResourceInclude Source="avares://EssenzaClip/Stili/Colori.axaml" />
+      </ResourceDictionary.MergedDictionaries>
+    </ResourceDictionary>
+  </Application.Resources>
+  <Application.Styles>
+    <FluentTheme>
+      <FluentTheme.Palettes>
+        <ColorPaletteResources x:Key="Dark" Accent="#FFE0A83A" RegionColor="#FF111214" BaseHigh="#FFF0EBE0"
+                               BaseMedium="#FF9A948A" ChromeMediumLow="#FF1A1B1E" ChromeMedium="#FF1A1B1E"
+                               ChromeLow="#FF1A1B1E" ChromeHigh="#FF26272B" ListLow="#FF1A1B1E" ListMedium="#FF26272B"
+                               AltHigh="#FF111214" />
+      </FluentTheme.Palettes>
+    </FluentTheme>
+    <StyleInclude Source="avares://EssenzaClip/Stili/Controlli.axaml" />
+  </Application.Styles>
+</Application>

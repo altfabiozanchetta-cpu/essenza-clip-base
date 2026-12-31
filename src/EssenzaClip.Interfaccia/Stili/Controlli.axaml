@@ -1,0 +1,224 @@
+<Styles xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <!-- Lo stile dei controlli di Essenza (Finestra.cpp): pulsanti piatti color superficie, angoli 3, più chiari sotto il mouse. -->
+  <Style Selector="Window">
+    <Setter Property="FontFamily" Value="Segoe UI" />
+    <Setter Property="FontSize" Value="13" />
+    <Setter Property="Foreground" Value="{StaticResource PennelloTesto}" />
+    <Setter Property="Background" Value="{StaticResource PennelloFondo}" />
+  </Style>
+
+  <Style Selector="Button">
+    <Setter Property="Background" Value="{StaticResource PennelloSuperficie}" />
+    <Setter Property="Foreground" Value="{StaticResource PennelloTesto}" />
+    <Setter Property="BorderThickness" Value="0" />
+    <Setter Property="CornerRadius" Value="3" />
+    <Setter Property="Padding" Value="10,4" />
+    <Setter Property="FontSize" Value="13" />
+  </Style>
+  <Style Selector="Button:pointerover /template/ ContentPresenter#PART_ContentPresenter">
+    <Setter Property="Background" Value="{StaticResource PennelloLinea}" />
+    <Setter Property="Foreground" Value="{StaticResource PennelloChiaro}" />
+  </Style>
+  <Style Selector="Button:pressed /template/ ContentPresenter#PART_ContentPresenter">
+    <Setter Property="Background" Value="{StaticResource PennelloLinea}" />
+  </Style>
+  <Style Selector="Button:disabled /template/ ContentPresenter#PART_ContentPresenter">
+    <Setter Property="Background" Value="{StaticResource PennelloSuperficie}" />
+    <Setter Property="Opacity" Value="0.4" />
+  </Style>
+  <Style Selector="Button.accento">
+    <Setter Property="Foreground" Value="{StaticResource PennelloAccento}" />
+  </Style>
+  <Style Selector="Button.accento:pointerover /template/ ContentPresenter#PART_ContentPresenter">
+    <Setter Property="Foreground" Value="{StaticResource PennelloAccento}" />
+  </Style>
+
+  <Style Selector="ToggleButton">
+    <Setter Property="Background" Value="{StaticResource PennelloSuperficie}" />
+    <Setter Property="Foreground" Value="{StaticResource PennelloTesto}" />
+    <Setter Property="BorderThickness" Value="0" />
+    <Setter Property="CornerRadius" Value="3" />
+    <Setter Property="Padding" Value="10,4" />
+  </Style>
+  <Style Selector="ToggleButton:checked /template/ ContentPresenter#PART_ContentPresenter">
+    <Setter Property="Background" Value="{StaticResource PennelloLinea}" />
+    <Setter Property="Foreground" Value="{StaticResource PennelloAccento}" />
+  </Style>
+
+  <Style Selector="TextBox">
+    <Setter Property="Background" Value="{StaticResource PennelloSuperficie}" />
+    <Setter Property="Foreground" Value="{StaticResource PennelloChiaro}" />
+    <Setter Property="BorderBrush" Value="{StaticResource PennelloLinea}" />
+    <Setter Property="CornerRadius" Value="3" />
+    <Setter Property="SelectionBrush" Value="{StaticResource PennelloAccento}" />
+    <Setter Property="CaretBrush" Value="{StaticResource PennelloAccento}" />
+  </Style>
+  <Style Selector="TextBox:focus /template/ Border#PART_BorderElement">
+    <Setter Property="Background" Value="{StaticResource PennelloSuperficie}" />
+    <Setter Property="BorderBrush" Value="{StaticResource PennelloAccento}" />
+    <Setter Property="BorderThickness" Value="1" />
+  </Style>
+  <Style Selector="TextBox:pointerover /template/ Border#PART_BorderElement">
+    <Setter Property="Background" Value="{StaticResource PennelloSuperficie}" />
+  </Style>
+
+  <Style Selector="AutoCompleteBox, ComboBox">
+    <Setter Property="Background" Value="{StaticResource PennelloSuperficie}" />
+    <Setter Property="Foreground" Value="{StaticResource PennelloChiaro}" />
+    <Setter Property="BorderBrush" Value="{StaticResource PennelloLinea}" />
+    <Setter Property="CornerRadius" Value="3" />
+  </Style>
+  <Style Selector="AutoCompleteBox /template/ TextBox#PART_TextBox">
+    <Setter Property="Background" Value="{StaticResource PennelloSuperficie}" />
+    <Setter Property="BorderBrush" Value="{StaticResource PennelloLinea}" />
+  </Style>
+  <Style Selector="ComboBox:pointerover /template/ Border#Background">
+    <Setter Property="Background" Value="{StaticResource PennelloLinea}" />
+  </Style>
+
+  <!-- Elenchi: niente riquadri, la riga scelta ha la barretta d'accento a sinistra. -->
+  <Style Selector="ListBox">
+    <Setter Property="Background" Value="Transparent" />
+  </Style>
+  <Style Selector="ListBoxItem">
+    <Setter Property="Padding" Value="12,6" />
+    <Setter Property="BorderThickness" Value="2,0,0,0" />
+    <Setter Property="BorderBrush" Value="Transparent" />
+  </Style>
+  <Style Selector="ListBoxItem:pointerover /template/ ContentPresenter#PART_ContentPresenter">
+    <Setter Property="Background" Value="{StaticResource PennelloSuperficie}" />
+  </Style>
+  <Style Selector="ListBoxItem:selected /template/ ContentPresenter#PART_ContentPresenter">
+    <Setter Property="Background" Value="{StaticResource PennelloSuperficie}" />
+    <Setter Property="BorderBrush" Value="{StaticResource PennelloAccento}" />
+  </Style>
+  <Style Selector="ListBoxItem:selected:focus /template/ ContentPresenter#PART_ContentPresenter">
+    <Setter Property="Background" Value="{StaticResource PennelloSuperficie}" />
+  </Style>
+  <Style Selector="ListBoxItem:selected:pointerover /template/ ContentPresenter#PART_ContentPresenter">
+    <Setter Property="Background" Value="{StaticResource PennelloLinea}" />
+  </Style>
+
+  <Style Selector="TextBlock.secondario">
+    <Setter Property="Foreground" Value="{StaticResource PennelloSecondario}" />
+  </Style>
+  <Style Selector="TextBlock.piccolo">
+    <Setter Property="FontSize" Value="12" />
+  </Style>
+  <Style Selector="Border.linea">
+    <Setter Property="Background" Value="{StaticResource PennelloLinea}" />
+  </Style>
+  <!-- Pulsanti piccoli (pannello di Claude) e pericolosi. -->
+  <Style Selector="Button.piccolo">
+    <Setter Property="FontSize" Value="12" />
+    <Setter Property="Padding" Value="8,3" />
+  </Style>
+  <Style Selector="Button.pericolo">
+    <Setter Property="Foreground" Value="{StaticResource PennelloErrore}" />
+  </Style>
+  <Style Selector="Button.pericolo:pointerover /template/ ContentPresenter#PART_ContentPresenter">
+    <Setter Property="Foreground" Value="{StaticResource PennelloErrore}" />
+  </Style>
+  <Style Selector="CheckBox.piccolo">
+    <Setter Property="FontSize" Value="12" />
+    <Setter Property="Foreground" Value="{StaticResource PennelloSecondario}" />
+  </Style>
+
+  <!-- Barra di stato: pulsanti senza fondo, come semplice testo. -->
+  <Style Selector="Button.stato">
+    <Setter Property="Background" Value="Transparent" />
+    <Setter Property="Foreground" Value="{StaticResource PennelloSecondario}" />
+    <Setter Property="FontSize" Value="12" />
+    <Setter Property="Padding" Value="8,2" />
+    <Setter Property="MinHeight" Value="0" />
+  </Style>
+  <Style Selector="Button.stato:pointerover /template/ ContentPresenter#PART_ContentPresenter">
+    <Setter Property="Background" Value="{StaticResource PennelloSuperficie}" />
+    <Setter Property="Foreground" Value="{StaticResource PennelloChiaro}" />
+  </Style>
+
+  <!-- Le schede: testo secondario; quella in vista è chiara con la barretta d'ambra sotto. -->
+  <Style Selector="Border.scheda">
+    <Setter Property="Padding" Value="14,7,8,6" />
+    <Setter Property="BorderThickness" Value="0,0,0,2" />
+    <Setter Property="BorderBrush" Value="Transparent" />
+    <Setter Property="Background" Value="Transparent" />
+    <Setter Property="Cursor" Value="Hand" />
+  </Style>
+  <Style Selector="Border.scheda:pointerover">
+    <Setter Property="Background" Value="{StaticResource PennelloSuperficie}" />
+  </Style>
+  <Style Selector="Border.scheda.attiva">
+    <Setter Property="BorderBrush" Value="{StaticResource PennelloAccento}" />
+    <Setter Property="Background" Value="{StaticResource PennelloSuperficie}" />
+  </Style>
+  <Style Selector="Border.scheda TextBlock.nomeScheda">
+    <Setter Property="Foreground" Value="{StaticResource PennelloSecondario}" />
+  </Style>
+  <Style Selector="Border.scheda.attiva TextBlock.nomeScheda">
+    <Setter Property="Foreground" Value="{StaticResource PennelloChiaro}" />
+  </Style>
+  <Style Selector="Button.chiudiScheda">
+    <Setter Property="Background" Value="Transparent" />
+    <Setter Property="Foreground" Value="{StaticResource PennelloSecondario}" />
+    <Setter Property="Padding" Value="0" />
+    <Setter Property="Width" Value="16" />
+    <Setter Property="Height" Value="16" />
+    <Setter Property="MinHeight" Value="0" />
+    <Setter Property="FontSize" Value="13" />
+    <Setter Property="HorizontalContentAlignment" Value="Center" />
+    <Setter Property="VerticalContentAlignment" Value="Center" />
+    <Setter Property="Opacity" Value="0" />
+  </Style>
+  <Style Selector="Border.scheda:pointerover Button.chiudiScheda">
+    <Setter Property="Opacity" Value="1" />
+  </Style>
+  <Style Selector="Button.chiudiScheda:pointerover /template/ ContentPresenter#PART_ContentPresenter">
+    <Setter Property="Background" Value="{StaticResource PennelloLinea}" />
+    <Setter Property="Foreground" Value="{StaticResource PennelloChiaro}" />
+  </Style>
+  <!-- Il pallino «modificata» lascia il posto alla × quando il mouse è sopra. -->
+  <Style Selector="Border.scheda:pointerover Ellipse.pallino">
+    <Setter Property="Opacity" Value="0" />
+  </Style>
+
+  <!-- Linguette della colonna laterale: testo semplice, quella scelta in ambra. -->
+  <Style Selector="ToggleButton.linguetta">
+    <Setter Property="Background" Value="Transparent" />
+    <Setter Property="Foreground" Value="{StaticResource PennelloSecondario}" />
+    <Setter Property="FontSize" Value="12" />
+    <Setter Property="Padding" Value="8,3" />
+  </Style>
+  <Style Selector="ToggleButton.linguetta:disabled /template/ ContentPresenter#PART_ContentPresenter">
+    <Setter Property="Background" Value="Transparent" />
+    <Setter Property="Opacity" Value="0.35" />
+  </Style>
+  <Style Selector="ToggleButton.linguetta:checked /template/ ContentPresenter#PART_ContentPresenter">
+    <Setter Property="Background" Value="{StaticResource PennelloSuperficie}" />
+    <Setter Property="Foreground" Value="{StaticResource PennelloAccento}" />
+  </Style>
+  <!-- L'indice: righe fitte, per vedere tanti capitoli insieme. -->
+  <Style Selector="ListBox#ElencoIndice ListBoxItem">
+    <Setter Property="Padding" Value="12,3" />
+    <Setter Property="FontSize" Value="12.5" />
+  </Style>
+  <Style Selector="Button.stato.acceso">
+    <Setter Property="Foreground" Value="{StaticResource PennelloAccento}" />
+  </Style>
+
+  <!-- Una riga dell'elenco dei materiali. -->
+  <Style Selector="Border.materiale">
+    <Setter Property="Background" Value="Transparent" />
+  </Style>
+  <Style Selector="Border.materiale:pointerover">
+    <Setter Property="Background" Value="{StaticResource PennelloSuperficie}" />
+  </Style>
+
+  <Style Selector="GridSplitter">
+    <Setter Property="MinWidth" Value="1" />
+  </Style>
+  <Style Selector="MenuItem">
+    <Setter Property="FontSize" Value="13" />
+  </Style>
+</Styles>

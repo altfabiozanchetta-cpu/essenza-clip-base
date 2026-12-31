@@ -1,0 +1,21 @@
+<ResourceDictionary xmlns="https://github.com/avaloniaui"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <!-- Palette di Essenza. -->
+  <Color x:Key="ColoreFondo">#FF111214</Color>
+  <Color x:Key="ColoreSuperficie">#FF1A1B1E</Color>
+  <Color x:Key="ColoreLinea">#FF26272B</Color>
+  <Color x:Key="ColoreTesto">#FFC9C3B8</Color>
+  <Color x:Key="ColoreChiaro">#FFF0EBE0</Color>
+  <Color x:Key="ColoreSecondario">#FF9A948A</Color>
+  <Color x:Key="ColoreAccento">#FFE0A83A</Color>
+  <Color x:Key="ColoreErrore">#FFE0533A</Color>
+
+  <SolidColorBrush x:Key="PennelloFondo" Color="{StaticResource ColoreFondo}" />
+  <SolidColorBrush x:Key="PennelloSuperficie" Color="{StaticResource ColoreSuperficie}" />
+  <SolidColorBrush x:Key="PennelloLinea" Color="{StaticResource ColoreLinea}" />
+  <SolidColorBrush x:Key="PennelloTesto" Color="{StaticResource ColoreTesto}" />
+  <SolidColorBrush x:Key="PennelloChiaro" Color="{StaticResource ColoreChiaro}" />
+  <SolidColorBrush x:Key="PennelloSecondario" Color="{StaticResource ColoreSecondario}" />
+  <SolidColorBrush x:Key="PennelloAccento" Color="{StaticResource ColoreAccento}" />
+  <SolidColorBrush x:Key="PennelloErrore" Color="{StaticResource ColoreErrore}" />
+</ResourceDictionary>

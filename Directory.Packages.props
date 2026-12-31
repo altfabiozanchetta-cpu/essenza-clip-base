@@ -1,0 +1,26 @@
+<Project>
+  <!-- Versioni dei pacchetti in un solo posto. Sono le stesse di Essenza PDF (funzionano insieme, 11/12/2026).
+       ATTENZIONE: FFmpeg.AutoGen deve avere la stessa versione delle DLL nella cartella ffmpeg (8.1, LGPL).
+       SkiaSharp deve restare quella portata da Avalonia.Skia. -->
+  <PropertyGroup>
+    <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- Interfaccia -->
+    <PackageVersion Include="Avalonia" Version="12.2.1" />
+    <PackageVersion Include="Avalonia.Desktop" Version="12.2.1" />
+    <PackageVersion Include="Avalonia.Themes.Fluent" Version="12.2.1" />
+    <PackageVersion Include="Avalonia.Headless" Version="12.2.1" />
+    <PackageVersion Include="Avalonia.Skia" Version="12.2.1" />
+    <!-- Video e audio: binding di FFmpeg (MIT), disegno (MIT), uscita audio di Windows (MIT) -->
+    <PackageVersion Include="FFmpeg.AutoGen.Bindings.DynamicallyLoaded" Version="8.1.0" />
+    <PackageVersion Include="SkiaSharp" Version="3.119.4" />
+    <!-- La forma delle scritte (MIT): la stessa versione portata da Avalonia.HarfBuzz. -->
+    <PackageVersion Include="HarfBuzzSharp" Version="8.3.1.3" />
+    <PackageVersion Include="NAudio.Wasapi" Version="3.3.0" />
+    <!-- Claude (MCP) -->
+    <PackageVersion Include="ModelContextProtocol.AspNetCore" Version="2.4.1" />
+    <!-- Test -->
+    <PackageVersion Include="xunit.v3" Version="4.0.4" />
+  </ItemGroup>
+</Project>
